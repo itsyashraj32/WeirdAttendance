@@ -1,0 +1,23 @@
+# Private configuration and local state
+.env
+.env.*
+!.env.example
+local.properties
+*.jks
+*.keystore
+*.pem
+*.key
+*.log
+.DS_Store
+.git/
+.gradle/
+.idea/
+.kotlin/
+build/
+release/
+node_modules/
+venv/
+.venv/
+__pycache__/
+private/
+captures/
