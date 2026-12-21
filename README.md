@@ -26,3 +26,7 @@ chmod +x gradlew
 ## Privacy and testing
 
 Login failures no longer dump raw portal responses, passwords, or session cookies. Credential preferences are excluded from Android backup and device transfer. No live school login or end-to-end attendance sync was tested. The separate Python helper requires its own dependencies and authorized test credentials. Keep local configuration and any captured data out of Git.
+
+## License
+
+Yashraj Singh’s original code is available under the [MIT License](LICENSE). You may use, modify, redistribute, and sell it. Keep the copyright and license notice with copies or substantial portions of the code. Third-party components retain their own licenses.
