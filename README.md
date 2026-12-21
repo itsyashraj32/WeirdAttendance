@@ -1,11 +1,28 @@
 # Weird Attendance
 
-Unfinished Android academic dashboard with Compose screens, attendance models, local storage, and an ERP login/client integration.
+**Debug prerelease for testing only · Android 13 or newer**
 
-## Open the source
+[Download the debug APK](https://github.com/itsyashraj32/WeirdAttendance/releases/download/v1.0-debug/WeirdAttendance-1.0-debug.apk) · [Download the Android Studio source](WeirdAttendance-source.zip)
 
-Extract `WeirdAttendance-source.zip` and open it in Android Studio. Inspect `docs/PROJECT_SPEC.md` for the original design. Timetable, attendance, and to-do screens may be placeholders; planned features are not completion claims. The Python ERP helper requires the packages in its requirements.txt and runtime credentials supplied through an untracked .env file. Use only an account you are authorized to access. No live login was tested. The local .env and captured CAPTCHA image were excluded.
+Weird Attendance is a Kotlin and Jetpack Compose prototype for an academic dashboard. It includes local storage, attendance models and a school portal client. Some screens, including timetable and tasks, are unfinished.
 
-## Archive status
+## Try the preview
 
-Recovered from local project files and/or project discussions on 30 November 2026. This upload preserves the available work; it does not establish production readiness. No build or live-service execution was performed during archiving. Local credentials, signing keys, generated build output, and personal capture data are excluded. No open-source license has been selected.
+Open the APK on a spare Android device or emulator. Android will prompt you to confirm installation. This is a debuggable build signed with a development certificate. Use test data only. Avoid entering real school credentials. A future release with a different signing key may require uninstalling the preview, which clears its local data.
+
+SHA-256 for the debug APK
+
+`e81a5a0d1ff27505949a699f31819b1582529215c4a87c6899ca503a7358ba3a`
+
+## Build from source
+
+Extract the ZIP and open the folder containing `settings.gradle.kts` in Android Studio. Install Android SDK 36.1, sync Gradle, and run on Android 13+.
+
+```sh
+chmod +x gradlew
+./gradlew :app:assembleDebug :app:testDebugUnitTest
+```
+
+## Privacy and testing
+
+Login failures no longer dump raw portal responses, passwords, or session cookies. Credential preferences are excluded from Android backup and device transfer. No live school login or end-to-end attendance sync was tested. The separate Python helper requires its own dependencies and authorized test credentials. Keep local configuration and any captured data out of Git.
